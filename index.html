@@ -34,12 +34,12 @@
 <div class="lead">
 <div class="eyebrow"><i></i>Featured study <em>/</em> 01</div>
 <h1>How queue position flips a backtest</h1>
-<p class="sub">Two 1¢ bids on each of 9,136 five-minute Bitcoin markets. Changing one assumption about cancellations turns a simulated profit into a loss.</p>
+<p class="sub">I backtested two 1¢ bids on each of 9,136 five-minute Bitcoin markets. Changing one assumption about cancellations turned a profit into a loss.</p>
 <div class="links"><a class="button" href="queue/index.html">Read study<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></a><a class="download" href="data/queue.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Download CSV</a></div>
 </div>
-<figure class="chart mint" data-i="0" aria-label="Simulated PnL">
-<div class="chart-head"><h2>Simulated PnL <span class="unit">pUSD</span></h2><div class="switch"></div></div>
-<div class="graph" role="group" tabindex="0" aria-label="Simulated PnL. Hover, tap or use the arrow keys to inspect values."><div class="canvas"></div><div class="tip" hidden></div><span class="sr" aria-live="polite"></span></div>
+<figure class="chart mint" data-i="0" aria-label="Backtest PnL">
+<div class="chart-head"><h2>Backtest PnL <span class="unit">pUSD</span></h2><div class="switch"></div></div>
+<div class="graph" role="group" tabindex="0" aria-label="Backtest PnL. Hover, tap or use the arrow keys to inspect values."><div class="canvas"></div><div class="tip" hidden></div><span class="sr" aria-live="polite"></span></div>
 <figcaption><div class="legend"></div><span class="period">Aug – Dec 2026</span></figcaption></figure>
 
 </div></section>
@@ -59,12 +59,12 @@
 <a class="tile amber" href="win-rate/index.html" aria-label="205 wins, 11 losses, negative PnL">
 <div class="tileline"><span class="mono">04 <em>/</em> Risk</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></div>
 <div class="spark" data-i="3" aria-hidden="true"></div>
-<h3>205 wins, 11 losses, negative PnL</h3><p>How a 94.9% win rate concealed a lopsided distribution of gains and losses.</p>
-<div class="tagline"><span><i></i>Paper trading</span><span>216 positions</span></div></a>
+<h3>205 wins, 11 losses, negative PnL</h3><p>Why a 94.9% win rate still led to a loss in paper trading.</p>
+<div class="tagline"><span><i></i>Paper Trading</span><span>216 positions</span></div></a>
 </div></section>
 <section id="method" class="wrap method">
 <div class="heading"><h2>Methodology</h2><div class="rule"></div><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#link"/></svg></div>
-<div class="grid"><div class="explain"><h3>Simulation</h3><p>I replay the same observations with different assumptions about fills. Each result is conditional on the stated rules.</p></div><div class="explain"><h3>Live measurements</h3><p>I measure the interval between sending a request and receiving its response. Exchange matching time remains unknown.</p></div><div class="explain"><h3>Paper trading</h3><p>I reconcile simulated costs, fees, sales and payouts. No real money changes hands in a paper run.</p></div></div>
+<div class="grid"><div class="explain"><h3>Historical backtest</h3><p>I replay the same observations with different assumptions about fills. Each result is conditional on the stated rules.</p></div><div class="explain"><h3>Live measurements</h3><p>I measure the interval between sending a request and receiving its response. Exchange matching time remains unknown.</p></div><div class="explain"><h3>Paper Trading</h3><p>I track purchases, fees, sales and payouts in a paper trading account without risking real funds.</p></div></div>
 </section>
 <section id="about" class="wrap about"><div><div class="eyebrow"><i></i>About</div><h2>Petr <span>@PetyaAn</span></h2><a href="https://github.com/PetyaAn/petyaan.github.io" class="download"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#git"/></svg>Research on GitHub<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></a></div>
 <div><p>I’m Petr. I study how order books, latency and execution change the results of trading experiments on prediction markets.</p><p>I work with historical order books, paper trading records and measured response times. My research focuses on short-duration Bitcoin markets on Polymarket. I publish aggregated data alongside each study.</p></div></section>

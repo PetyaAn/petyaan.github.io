@@ -34,12 +34,12 @@
 <div class="lead">
 <div class="eyebrow"><i></i>Главное исследование <em>/</em> 01</div>
 <h1>Как очередь превращает прибыль в убыток</h1>
-<p class="sub">На каждом из 9 136 пятиминутных рынков BTC ставим две заявки по 1¢. Проверяем, как результат симуляции зависит от того, кто отменяет заявки в очереди.</p>
+<p class="sub">В бэктесте на 9 136 пятиминутных рынках BTC я проверил две заявки по 1¢. Результат зависел от того, где в очереди отменялись заявки.</p>
 <div class="links"><a class="button" href="queue/index.html">Читать исследование<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></a><a class="download" href="../data/queue.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Скачать CSV</a></div>
 </div>
-<figure class="chart mint" data-i="0" aria-label="Расчётный PnL">
-<div class="chart-head"><h2>Расчётный PnL <span class="unit">pUSD</span></h2><div class="switch"></div></div>
-<div class="graph" role="group" tabindex="0" aria-label="Расчётный PnL. Для просмотра значений наведите курсор, коснитесь графика или используйте стрелки."><div class="canvas"></div><div class="tip" hidden></div><span class="sr" aria-live="polite"></span></div>
+<figure class="chart mint" data-i="0" aria-label="Backtest PnL">
+<div class="chart-head"><h2>Backtest PnL <span class="unit">pUSD</span></h2><div class="switch"></div></div>
+<div class="graph" role="group" tabindex="0" aria-label="Backtest PnL. Для просмотра значений наведите курсор, коснитесь графика или используйте стрелки."><div class="canvas"></div><div class="tip" hidden></div><span class="sr" aria-live="polite"></span></div>
 <figcaption><div class="legend"></div><span class="period">Авг – дек 2026</span></figcaption></figure>
 
 </div></section>
@@ -59,15 +59,15 @@
 <a class="tile amber" href="win-rate/index.html" aria-label="205 побед, 11 поражений и убыток">
 <div class="tileline"><span class="mono">04 <em>/</em> Риск</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></div>
 <div class="spark" data-i="3" aria-hidden="true"></div>
-<h3>205 побед, 11 поражений и убыток</h3><p>Почему при 94,9% прибыльных сделок совокупный результат оказался отрицательным.</p>
-<div class="tagline"><span><i></i>Виртуальная торговля</span><span>216 позиций</span></div></a>
+<h3>205 побед, 11 поражений и убыток</h3><p>Почему при 94,9% прибыльных сделок результат тестирования в режиме Paper Trading оказался отрицательным.</p>
+<div class="tagline"><span><i></i>Paper Trading</span><span>216 позиций</span></div></a>
 </div></section>
 <section id="method" class="wrap method">
 <div class="heading"><h2>Методика</h2><div class="rule"></div><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#link"/></svg></div>
-<div class="grid"><div class="explain"><h3>Симуляция</h3><p>Повторяю одни и те же наблюдения с разными допущениями об исполнении. Итог зависит от выбранных правил.</p></div><div class="explain"><h3>Реальные замеры</h3><p>Измеряю время от отправки запроса до получения ответа. Точное время сделки внутри биржи остаётся неизвестным.</p></div><div class="explain"><h3>Виртуальная торговля</h3><p>Сверяю смоделированные затраты, комиссии, продажи и выплаты. Деньги в такой серии виртуальные.</p></div></div>
+<div class="grid"><div class="explain"><h3>Исторический бэктест</h3><p>Повторяю одни и те же наблюдения с разными допущениями об исполнении. Итог зависит от выбранных правил.</p></div><div class="explain"><h3>Реальные замеры</h3><p>Измеряю время от отправки запроса до получения ответа. Точное время сделки внутри биржи остаётся неизвестным.</p></div><div class="explain"><h3>Paper Trading</h3><p>Проверяю стратегию без участия реальных денег. В журнале учитываю покупки, комиссии, продажи и выплаты.</p></div></div>
 </section>
 <section id="about" class="wrap about"><div><div class="eyebrow"><i></i>Об авторе</div><h2>Пётр <span>@PetyaAn</span></h2><a href="https://github.com/PetyaAn/petyaan.github.io" class="download"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#git"/></svg>Исследования на GitHub<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></a></div>
-<div><p>Я Пётр. Изучаю, как стакан, задержка и исполнение заявок влияют на результаты экспериментов на рынках прогнозов.</p><p>Я работаю с историей стакана, журналами виртуальной торговли и замерами задержек. В центре моих исследований — краткосрочные рынки биткоина на Polymarket. К каждому исследованию прилагаю агрегированные данные.</p></div></section>
+<div><p>Я Пётр. Изучаю, как стакан, задержка и исполнение заявок влияют на результаты экспериментов на рынках прогнозов.</p><p>Я работаю с историей стакана, журналами сделок в режиме Paper Trading и замерами задержек. В центре моих исследований — краткосрочные рынки биткоина на Polymarket. К каждому исследованию прилагаю агрегированные данные.</p></div></section>
 </main>
 <footer class="wrap"><span>© 2026 Пётр · @PetyaAn</span><span>Исследовательские материалы. Не являются инвестиционной рекомендацией.</span><a href="#top">Наверх<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></a></footer>
 </body></html>
