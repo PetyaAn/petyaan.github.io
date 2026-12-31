@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Когда цена стала известна? · Пётр</title>
+<meta name="description" content="Метка времени у цены и момент её получения расходятся. Из-за этой разницы бэктест может заглянуть в будущее.">
+<meta name="theme-color" content="#090e14">
+<link rel="canonical" href="https://petyaan.github.io/ru/oracle-clock/">
+<link rel="alternate" hreflang="en" href="https://petyaan.github.io/oracle-clock/"><link rel="alternate" hreflang="ru" href="https://petyaan.github.io/ru/oracle-clock/">
+<meta property="og:type" content="article"><meta property="og:title" content="Когда цена стала известна? · Пётр">
+<meta property="og:description" content="Метка времени у цены и момент её получения расходятся. Из-за этой разницы бэктест может заглянуть в будущее."><meta property="og:image" content="https://petyaan.github.io/share-oracle-clock-ru.png">
+<meta property="og:url" content="https://petyaan.github.io/ru/oracle-clock/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg"><link rel="stylesheet" href="../../style.css?v=2">
+<script src="../../series.js?v=2" defer></script><script src="../../app.js?v=2" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="go" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 6l2-2a5.66 5.66 0 0 1 8 8l-3 3m-3 3-2 2a5.66 5.66 0 0 1-8-8l3-3m1 8 8-10"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.15c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.71 1.26 3.37.96.1-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.19-3.11-.12-.3-.51-1.48.12-3.08 0 0 .97-.31 3.19 1.19A11.1 11.1 0 0 1 12 6.3c.99 0 1.97.13 2.89.39 2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.08.74.81 1.19 1.84 1.19 3.11 0 4.46-2.71 5.43-5.3 5.72.42.36.79 1.06.79 2.15v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"/></symbol></svg>
+<a href="#main" class="skip">К содержанию</a>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><img src="../../mark.svg" alt="" width="36" height="36">Пётр <small>@PetyaAn</small></a>
+<nav id="nav" aria-label="Исследования"><a href="../index.html#research">Исследования</a><a href="../index.html#method">Методика</a><a href="../index.html#about">Об авторе</a></nav>
+<div class="actions">
+<div class="language"><a lang="en" href="../../oracle-clock/index.html" >EN</a><a lang="ru" href="index.html" aria-current="page">RU</a></div>
+<a class="github" aria-label="GitHub · PetyaAn" href="https://github.com/PetyaAn" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#git"/></svg></a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span><span></span></button>
+</div></div></header>
+<main id="main">
+<article class="wrap paper blue">
+<div class="articlebar"><a href="../index.html#research"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg> Все исследования</a><button id="copy" data-done="Ссылка скопирована"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#link"/></svg><span>Скопировать ссылку</span></button></div>
+<div class="eyebrow"><i></i>Исследование 07 <em>/</em> Аудит времени</div>
+<h1>Когда цена стала известна?</h1><p class="sub">Метка времени у цены и момент её получения расходятся. Из-за этой разницы бэктест может заглянуть в будущее.</p>
+<div class="byline">Пётр · @PetyaAn <em>/</em> Polymarket <em>/</em> BTC 5m</div>
+<figure class="chart blue" data-i="6" aria-label="Доступность цены">
+<div class="chart-head"><h2>Доступность цены <span class="unit"></span></h2><div class="switch"></div></div>
+<div class="graph" role="group" tabindex="0" aria-label="Доступность цены. Для просмотра значений наведите курсор, коснитесь графика или используйте стрелки."><div class="canvas"></div><div class="tip" hidden></div><span class="sr" aria-live="polite"></span></div>
+<figcaption><div class="legend"></div><span class="period">14 авг 2026 · UTC</span></figcaption></figure>
+
+<div class="below"><a class="download" href="../../data/oracle-clock.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Скачать CSV</a><span>Для просмотра значений наведите курсор, коснитесь графика или используйте стрелки.</span></div>
+<div class="stats"><div><strong>289</strong><span>Уникальных границ</span></div><div><strong>279</strong><span>Точных наблюдений</span></div><div><strong>1,328 с</strong><span>Медианная задержка</span></div></div>
+<div class="prose">
+<section><h2>У одной цены два времени</h2><p>Я сопоставил время, к которому относится средневзвешенная по времени цена Chainlink, с моментом её получения сборщиком PMData. У 288 последовательных рынков за сутки 289 уникальных границ. Закрытие одного рынка совпадает с открытием следующего.</p></section><section><h2>Что было известно через секунду</h2><p>Через секунду сборщик получил точную цену для 41 из 289 границ, через полторы — для 198, через две — для 264. Для десяти границ точной записи в файле нет. Они входят в знаменатель покрытия, а задержку я считал только по полученным записям.</p><p>Накопительный график показывает, сколько значений было доступно к выбранному моменту. Столбцы показывают новые поступления за предыдущие 100 миллисекунд.</p></section><section><h2>Откуда берётся заглядывание в будущее</h2><p>Если соединить таблицы только по времени наблюдения, в бэктест попадёт цена, которую сборщик тогда ещё не получил. Поэтому для каждой точки решения я сначала проверяю время получения. Более ранняя доступная цена может отличаться от итоговой.</p></section><section class="lim"><h2>Данные и ограничения</h2><p>Я сгруппировал данные о времени получения из публичного архива PMData по 100 мс. Замер относится к конкретному сборщику за один день. Вклад публикации, передачи и обработки по отдельности неизвестен.</p>
+<p class="credit">Источник агрегированных данных · <a href="https://huggingface.co/datasets/mileswangs/polymarket-btc-updown-5m-orderbook-tick-data/tree/f846bf0a142e3697b463b28f327542d315ea0d7f">PMData</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><a class="download" href="../../data/oracle-clock.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Скачать CSV</a></section>
+</div>
+<a class="next" href="../streaks/index.html"><span class="mono">Далее / 08</span><b>Продолжится ли серия?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></b></a>
+</article>
+</main>
+<footer class="wrap"><span>© 2026 Пётр · @PetyaAn</span><span>Исследовательские материалы. Не являются инвестиционной рекомендацией.</span><a href="#top">Наверх<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></a></footer>
+</body></html>

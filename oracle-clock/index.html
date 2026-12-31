@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When was the price known? · Petr</title>
+<meta name="description" content="A price carries a timestamp. The collector received it later. That gap can let a backtest see the future.">
+<meta name="theme-color" content="#090e14">
+<link rel="canonical" href="https://petyaan.github.io/oracle-clock/">
+<link rel="alternate" hreflang="en" href="https://petyaan.github.io/oracle-clock/"><link rel="alternate" hreflang="ru" href="https://petyaan.github.io/ru/oracle-clock/">
+<meta property="og:type" content="article"><meta property="og:title" content="When was the price known? · Petr">
+<meta property="og:description" content="A price carries a timestamp. The collector received it later. That gap can let a backtest see the future."><meta property="og:image" content="https://petyaan.github.io/share-oracle-clock-en.png">
+<meta property="og:url" content="https://petyaan.github.io/oracle-clock/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../mark.svg"><link rel="stylesheet" href="../style.css?v=2">
+<script src="../series.js?v=2" defer></script><script src="../app.js?v=2" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="go" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 6l2-2a5.66 5.66 0 0 1 8 8l-3 3m-3 3-2 2a5.66 5.66 0 0 1-8-8l3-3m1 8 8-10"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.15c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.71 1.26 3.37.96.1-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.19-3.11-.12-.3-.51-1.48.12-3.08 0 0 .97-.31 3.19 1.19A11.1 11.1 0 0 1 12 6.3c.99 0 1.97.13 2.89.39 2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.08.74.81 1.19 1.84 1.19 3.11 0 4.46-2.71 5.43-5.3 5.72.42.36.79 1.06.79 2.15v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"/></symbol></svg>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><img src="../mark.svg" alt="" width="36" height="36">Petr <small>@PetyaAn</small></a>
+<nav id="nav" aria-label="Research"><a href="../index.html#research">Research</a><a href="../index.html#method">Methodology</a><a href="../index.html#about">About</a></nav>
+<div class="actions">
+<div class="language"><a lang="en" href="index.html" aria-current="page">EN</a><a lang="ru" href="../ru/oracle-clock/index.html" >RU</a></div>
+<a class="github" aria-label="GitHub · PetyaAn" href="https://github.com/PetyaAn" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#git"/></svg></a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+</div></div></header>
+<main id="main">
+<article class="wrap paper blue">
+<div class="articlebar"><a href="../index.html#research"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg> All studies</a><button id="copy" data-done="Link copied"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#link"/></svg><span>Copy link</span></button></div>
+<div class="eyebrow"><i></i>Study 07 <em>/</em> Timing audit</div>
+<h1>When was the price known?</h1><p class="sub">A price carries a timestamp. The collector received it later. That gap can let a backtest see the future.</p>
+<div class="byline">Petr · @PetyaAn <em>/</em> Polymarket <em>/</em> BTC 5m</div>
+<figure class="chart blue" data-i="6" aria-label="Price availability">
+<div class="chart-head"><h2>Price availability <span class="unit"></span></h2><div class="switch"></div></div>
+<div class="graph" role="group" tabindex="0" aria-label="Price availability. Hover, tap or use the arrow keys to inspect values."><div class="canvas"></div><div class="tip" hidden></div><span class="sr" aria-live="polite"></span></div>
+<figcaption><div class="legend"></div><span class="period">14 Aug 2026 · UTC</span></figcaption></figure>
+
+<div class="below"><a class="download" href="../data/oracle-clock.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Download CSV</a><span>Hover, tap or use the arrow keys to inspect values.</span></div>
+<div class="stats"><div><strong>289</strong><span>Distinct boundaries</span></div><div><strong>279</strong><span>Exact observations</span></div><div><strong>1.328 s</strong><span>Median delay</span></div></div>
+<div class="prose">
+<section><h2>A timestamp has two jobs</h2><p>I compared the time a Chainlink average price referred to with the time the PMData collector received it. A full day of 288 consecutive markets has 289 distinct boundaries because one market closes as the next opens.</p></section><section><h2>What was available one second later?</h2><p>The collector had received 41 of 289 exact boundary observations after one second, 198 after 1.5 seconds and 264 after two seconds. Ten boundaries had no exact observation in the file. I kept them in the coverage denominator and excluded them from delay percentiles.</p><p>The cumulative view shows availability by each cutoff. The histogram counts new arrivals in the preceding 100 milliseconds.</p></section><section><h2>How a backtest can look ahead</h2><p>A join on observation time alone can give the test a price that the collector had yet to receive. For a decision at a given time, I check the receipt timestamp first. An older price available then may still differ from the final value.</p></section><section class="lim"><h2>Data &amp; limitations</h2><p>I grouped public PMData receipt times into 100 ms intervals. The delay belongs to this collector on one day. It cannot isolate publication, transport or processing time.</p>
+<p class="credit">Aggregated from · <a href="https://huggingface.co/datasets/mileswangs/polymarket-btc-updown-5m-orderbook-tick-data/tree/f846bf0a142e3697b463b28f327542d315ea0d7f">PMData</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><a class="download" href="../data/oracle-clock.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Download CSV</a></section>
+</div>
+<a class="next" href="../streaks/index.html"><span class="mono">Next study / 08</span><b>Will the streak continue?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></b></a>
+</article>
+</main>
+<footer class="wrap"><span>© 2026 Petr · @PetyaAn</span><span>Research for educational purposes. No investment advice.</span><a href="#top">Back to top<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></a></footer>
+</body></html>

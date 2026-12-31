@@ -1,0 +1,6 @@
+scenario,backtest_pnl_usd
+base,530.743252
+cost_1c,-658.917861
+cost_2c,-1848.578974
+exclude_top_two,-2544.619543
+exclude_best_day,-1260.541879

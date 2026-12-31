@@ -1,0 +1,4 @@
+period,observations,mean_log_loss_gain,sum_log_loss_gain
+I,8256,8.2750501e-05,0.683188134
+II,8448,-4.7719691e-05,-0.40313595
+III,5952,-0.000154978524,-0.922432172

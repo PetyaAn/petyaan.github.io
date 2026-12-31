@@ -10,8 +10,8 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Petr · Independent quantitative research">
 <meta property="og:description" content="Independent research on Polymarket order books, latency and forecasting. Interactive charts, methods and downloadable data by Petr."><meta property="og:image" content="https://petyaan.github.io/share-queue-en.png">
 <meta property="og:url" content="https://petyaan.github.io/"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
-<script src="series.js" defer></script><script src="app.js" defer></script>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=2">
+<script src="series.js?v=2" defer></script><script src="app.js?v=2" defer></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -44,7 +44,39 @@
 
 </div></section>
 <section id="research" class="wrap library">
-<div class="heading"><h2>More research</h2><div class="rule"></div><span class="mono">02 — 04</span></div>
+<div class="heading"><h2>New research</h2><div class="rule"></div><span class="mono">05 — 10</span></div>
+<div class="grid">
+<a class="tile amber" href="one-cent/index.html" aria-label="The cost of one cent">
+<div class="tileline"><span class="mono">05 <em>/</em> Execution costs</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></div>
+<div class="spark" data-i="4" aria-hidden="true"></div>
+<h3>The cost of one cent</h3><p>A profitable backtest turned negative when I added one cent per share. Two exceptional trades also changed the verdict.</p>
+<div class="tagline"><span><i></i>Historical backtest</span><span>314 trades</span></div></a>
+<a class="tile mint" href="coverage/index.html" aria-label="All markets, half the quotes">
+<div class="tileline"><span class="mono">06 <em>/</em> Order books</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></div>
+<div class="spark" data-i="5" aria-hidden="true"></div>
+<h3>All markets, half the quotes</h3><p>The archive covered all 862 markets. Only 55.9% of the time grid had a usable pair of order books.</p>
+<div class="tagline"><span><i></i>Data audit</span><span>862 markets</span></div></a>
+<a class="tile blue" href="oracle-clock/index.html" aria-label="When was the price known?">
+<div class="tileline"><span class="mono">07 <em>/</em> Oracle data</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></div>
+<div class="spark" data-i="6" aria-hidden="true"></div>
+<h3>When was the price known?</h3><p>A price carries a timestamp. The collector received it later. That gap can let a backtest see the future.</p>
+<div class="tagline"><span><i></i>Timing audit</span><span>289 boundaries</span></div></a>
+<a class="tile violet" href="streaks/index.html" aria-label="Will the streak continue?">
+<div class="tileline"><span class="mono">08 <em>/</em> Probability</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></div>
+<div class="spark" data-i="7" aria-hidden="true"></div>
+<h3>Will the streak continue?</h3><p>After three identical outcomes, the next five-minute market repeated the direction 49.21% of the time. How much can we infer from that?</p>
+<div class="tagline"><span><i></i>Outcome analysis</span><span>12,960 outcomes</span></div></a>
+<a class="tile mint" href="time-slots/index.html" aria-label="Does the clock matter?">
+<div class="tileline"><span class="mono">09 <em>/</em> Statistics</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></div>
+<div class="spark" data-i="8" aria-hidden="true"></div>
+<h3>Does the clock matter?</h3><p>I compared the first and last five minutes of each quarter hour. A timing adjustment helped in just one of three periods.</p>
+<div class="tagline"><span><i></i>Forecast test</span><span>22,656 cases</span></div></a>
+<a class="tile blue" href="feed-tails/index.html" aria-label="What the median misses">
+<div class="tileline"><span class="mono">10 <em>/</em> Latency</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></div>
+<div class="spark" data-i="9" aria-hidden="true"></div>
+<h3>What the median misses</h3><p>Two public feeds had median delays just four milliseconds apart. Their 90th percentiles differed by more than 137 milliseconds.</p>
+<div class="tagline"><span><i></i>Public feed test</span><span>7,096 messages</span></div></a>
+</div><div class="heading"><h2>More research</h2><div class="rule"></div><span class="mono">02 — 04</span></div>
 <div class="grid">
 <a class="tile blue" href="latency/index.html" aria-label="Where did 15 milliseconds go?">
 <div class="tileline"><span class="mono">02 <em>/</em> Execution</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#out"/></svg></div>
