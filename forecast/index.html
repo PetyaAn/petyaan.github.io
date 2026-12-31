@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can a model beat the market price? · Petr</title>
+<meta name="description" content="Four classifiers take on a simple price benchmark in a test of downside probabilities.">
+<meta name="theme-color" content="#090e14">
+<link rel="canonical" href="https://petyaan.github.io/forecast/">
+<link rel="alternate" hreflang="en" href="https://petyaan.github.io/forecast/"><link rel="alternate" hreflang="ru" href="https://petyaan.github.io/ru/forecast/">
+<meta property="og:type" content="article"><meta property="og:title" content="Can a model beat the market price? · Petr">
+<meta property="og:description" content="Four classifiers take on a simple price benchmark in a test of downside probabilities."><meta property="og:image" content="https://petyaan.github.io/share-forecast-en.png">
+<meta property="og:url" content="https://petyaan.github.io/forecast/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../mark.svg"><link rel="stylesheet" href="../style.css">
+<script src="../series.js" defer></script><script src="../app.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="go" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 6l2-2a5.66 5.66 0 0 1 8 8l-3 3m-3 3-2 2a5.66 5.66 0 0 1-8-8l3-3m1 8 8-10"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.15c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.71 1.26 3.37.96.1-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.19-3.11-.12-.3-.51-1.48.12-3.08 0 0 .97-.31 3.19 1.19A11.1 11.1 0 0 1 12 6.3c.99 0 1.97.13 2.89.39 2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.08.74.81 1.19 1.84 1.19 3.11 0 4.46-2.71 5.43-5.3 5.72.42.36.79 1.06.79 2.15v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"/></symbol></svg>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><img src="../mark.svg" alt="" width="36" height="36">Petr <small>@PetyaAn</small></a>
+<nav id="nav" aria-label="Research"><a href="../index.html#research">Research</a><a href="../index.html#method">Methodology</a><a href="../index.html#about">About</a></nav>
+<div class="actions">
+<div class="language"><a lang="en" href="index.html" aria-current="page">EN</a><a lang="ru" href="../ru/forecast/index.html" >RU</a></div>
+<a class="github" aria-label="GitHub · PetyaAn" href="https://github.com/PetyaAn" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#git"/></svg></a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+</div></div></header>
+<main id="main">
+<article class="wrap paper violet">
+<div class="articlebar"><a href="../index.html#research"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg> All studies</a><button id="copy" data-done="Link copied"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#link"/></svg><span>Copy link</span></button></div>
+<div class="eyebrow"><i></i>Study 03 <em>/</em> Model evaluation</div>
+<h1>Can a model beat the market price?</h1><p class="sub">Four classifiers take on a simple price benchmark in a test of downside probabilities.</p>
+<div class="byline">Petr · @PetyaAn <em>/</em> Polymarket <em>/</em> BTC 5m</div>
+<figure class="chart violet" data-i="2" aria-label="Forecast error">
+<div class="chart-head"><h2>Forecast error <span class="unit"></span></h2><div class="switch"></div></div>
+<div class="graph" role="group" tabindex="0" aria-label="Forecast error. Hover, tap or use the arrow keys to inspect values."><div class="canvas"></div><div class="tip" hidden></div><span class="sr" aria-live="polite"></span></div>
+<figcaption><div class="legend"></div><span class="period">30 – 31 Dec 2026</span></figcaption></figure>
+
+<div class="below"><a class="download" href="../data/forecast.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Download CSV</a><span>Hover, tap or use the arrow keys to inspect values.</span></div>
+<div class="stats"><div><strong>109</strong><span>Test markets</span></div><div><strong>29</strong><span>Losing outcomes</span></div><div><strong>−0.00257</strong><span>Brier difference</span></div></div>
+<div class="prose">
+<section><h2>A price sets the baseline</h2><p>At the first confirmed buy in each market I asked how likely the purchased side was to lose at settlement. My baseline was one minus the best ask observed at submission. An ask of 0.74 implies a baseline loss estimate of 26%.</p><p>I compared that baseline with two regularized logistic regressions, one using only price and one using six features, and two boosted tree models. Inputs were limited to information available at the recorded response.</p></section><section><h2>A chronological split</h2><p>The fitting set contained 352 markets with purchases. I used a later 72 for calibration and another 109 for evaluation. I left 30-minute gaps between periods. The models received a constant adjustment to their log odds based on the calibration period. The price baseline was left unchanged.</p></section><section><h2>Small average difference, substantial uncertainty</h2><p>Lower scores indicate better forecasts. The six-feature regression scored 0.17427 on Brier versus 0.17684 for the price baseline. The difference of −0.00257 had a descriptive 95% interval from −0.00527 to +0.00031.</p><p>Zero lies inside that range. This particular sample does not establish a reliable improvement over price. It also says little about the size of a possible trading loss, since the target is the losing side, regardless of stake.</p></section><section class="lim"><h2>Data &amp; limitations</h2><p>Retrospective evaluation conditional on an executed buy. Sixteen test windows without a purchase were excluded. The night was already familiar before the analysis. Paired Brier differences used 5,000 bootstrap draws from 11 hourly blocks, seed 20261231. Training uncertainty is excluded. CSV columns report calibrated scores and interval endpoints.</p><a class="download" href="../data/forecast.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Download CSV</a></section>
+</div>
+<a class="next" href="../win-rate/index.html"><span class="mono">Next study / 04</span><b>205 wins, 11 losses, negative PnL<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></b></a>
+</article>
+</main>
+<footer class="wrap"><span>© 2026 Petr · @PetyaAn</span><span>Research for educational purposes. No investment advice.</span><a href="#top">Back to top<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></a></footer>
+</body></html>

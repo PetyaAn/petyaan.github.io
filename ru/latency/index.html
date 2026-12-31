@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Куда ушли 15 миллисекунд? · Пётр</title>
+<meta name="description" content="Сравнение времени ответа на 647 запросов покупки с исполнением в двух конфигурациях.">
+<meta name="theme-color" content="#090e14">
+<link rel="canonical" href="https://petyaan.github.io/ru/latency/">
+<link rel="alternate" hreflang="en" href="https://petyaan.github.io/latency/"><link rel="alternate" hreflang="ru" href="https://petyaan.github.io/ru/latency/">
+<meta property="og:type" content="article"><meta property="og:title" content="Куда ушли 15 миллисекунд? · Пётр">
+<meta property="og:description" content="Сравнение времени ответа на 647 запросов покупки с исполнением в двух конфигурациях."><meta property="og:image" content="https://petyaan.github.io/share-latency-ru.png">
+<meta property="og:url" content="https://petyaan.github.io/ru/latency/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg"><link rel="stylesheet" href="../../style.css">
+<script src="../../series.js" defer></script><script src="../../app.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="go" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 6l2-2a5.66 5.66 0 0 1 8 8l-3 3m-3 3-2 2a5.66 5.66 0 0 1-8-8l3-3m1 8 8-10"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.15c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.71 1.26 3.37.96.1-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.19-3.11-.12-.3-.51-1.48.12-3.08 0 0 .97-.31 3.19 1.19A11.1 11.1 0 0 1 12 6.3c.99 0 1.97.13 2.89.39 2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.08.74.81 1.19 1.84 1.19 3.11 0 4.46-2.71 5.43-5.3 5.72.42.36.79 1.06.79 2.15v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"/></symbol></svg>
+<a href="#main" class="skip">К содержанию</a>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><img src="../../mark.svg" alt="" width="36" height="36">Пётр <small>@PetyaAn</small></a>
+<nav id="nav" aria-label="Исследования"><a href="../index.html#research">Исследования</a><a href="../index.html#method">Методика</a><a href="../index.html#about">Об авторе</a></nav>
+<div class="actions">
+<div class="language"><a lang="en" href="../../latency/index.html" >EN</a><a lang="ru" href="index.html" aria-current="page">RU</a></div>
+<a class="github" aria-label="GitHub · PetyaAn" href="https://github.com/PetyaAn" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#git"/></svg></a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span><span></span></button>
+</div></div></header>
+<main id="main">
+<article class="wrap paper blue">
+<div class="articlebar"><a href="../index.html#research"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg> Все исследования</a><button id="copy" data-done="Ссылка скопирована"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#link"/></svg><span>Скопировать ссылку</span></button></div>
+<div class="eyebrow"><i></i>Исследование 02 <em>/</em> Реальные замеры</div>
+<h1>Куда ушли 15 миллисекунд?</h1><p class="sub">Сравнение времени ответа на 647 запросов покупки с исполнением в двух конфигурациях.</p>
+<div class="byline">Пётр · @PetyaAn <em>/</em> Polymarket <em>/</em> BTC 5m</div>
+<figure class="chart blue" data-i="1" aria-label="Время ответа">
+<div class="chart-head"><h2>Время ответа <span class="unit">мс</span></h2><div class="switch"></div></div>
+<div class="graph" role="group" tabindex="0" aria-label="Время ответа. Для просмотра значений наведите курсор, коснитесь графика или используйте стрелки."><div class="canvas"></div><div class="tip" hidden></div><span class="sr" aria-live="polite"></span></div>
+<figcaption><div class="legend"></div><span class="period">28–29 дек 2026</span></figcaption></figure>
+
+<div class="below"><a class="download" href="../../data/latency.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Скачать CSV</a><span>Для просмотра значений наведите курсор, коснитесь графика или используйте стрелки.</span></div>
+<div class="stats"><div><strong>79 мс</strong><span>Медиана Dublin</span></div><div><strong>64 мс</strong><span>Медиана AWS</span></div><div><strong>19,0%</strong><span>Разница медиан</span></div></div>
+<div class="prose">
+<section><h2>Что измерял таймер</h2><p>Для каждой покупки я засекал время от начала HTTP POST до получения и разбора полного ответа. В основную выборку вошли 466 ответов с ненулевым исполнением в первой конфигурации и 181 во второй.</p><p>Таймер работал на стороне клиента. Сделка могла состояться до отправки ответа биржей. По разнице медиан в 15 мс точный момент исполнения внутри биржи определить нельзя.</p></section><section><h2>Что произошло с медленными запросами</h2><p>Первая конфигурация работала на VPS в Дублине, вторая — на AWS в Ирландии с другим сетевым маршрутом. 95-й процентиль снизился с 87 до 67 мс. На AWS за 70 мс или быстрее пришли 179 из 181 ответа с исполнением. В предыдущей конфигурации таких ответов среди 466 не было.</p></section><section><h2>Проверка состава выборки</h2><p>Если добавить запросы без исполнения, получим 533 и 226 наблюдений. Медианы сдвинутся до 80 и 65 мс. Разрыв сохранится. Доля запросов с исполнением составила 87,4% и 80,1%.</p><p>Измерения шли в разные периоды. Одновременно менялись рынок, сервер и маршрут. Чтобы выделить эффект одного фактора, нужен контролируемый эксперимент. По времени ответа судить о прибыльности нельзя.</p></section><section class="lim"><h2>Данные и ограничения</h2><p>Журналы клиента по 116 и 70 пятиминутным рынкам BTC до 29 декабря 2026 года, 10:50 UTC. CSV содержит число ответов по целым миллисекундам. На графике — доля ответов в каждой группе. Отдельные заявки и идентификаторы счёта исключены.</p><a class="download" href="../../data/latency.csv" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#down"/></svg> Скачать CSV</a></section>
+</div>
+<a class="next" href="../forecast/index.html"><span class="mono">Далее / 03</span><b>Можно ли улучшить прогноз по цене?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></b></a>
+</article>
+</main>
+<footer class="wrap"><span>© 2026 Пётр · @PetyaAn</span><span>Исследовательские материалы. Не являются инвестиционной рекомендацией.</span><a href="#top">Наверх<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#go"/></svg></a></footer>
+</body></html>
